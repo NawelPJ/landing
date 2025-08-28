@@ -1,0 +1,25 @@
+.footer {
+  background: #2C2B2B;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  align-items: center;
+  height: 100px;
+  padding: 50px 50px;
+  color: rgba(107,108,108);
+}
+.footer-links {
+  display: flex;
+  text-align: center;
+}
+.footer-links a {
+  color: rgb(30,221,136);
+  opacity: 1;
+  text-decoration: none;
+  font-size: 24px;
+  padding: 30px 10px;
+}
+
+.footer .fa-heart {
+  color: #D23333;
+}
